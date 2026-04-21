@@ -39,8 +39,8 @@ public class NewsCheckHistory {
     @Column(name = "claimed_source_url", length = 1024)
     private String claimedSourceUrl;
 
-    @Column(name = "matched_sources_json", columnDefinition = "LONGTEXT")
-    private String matchedSourcesJson;
+    @Column(name = "matched_sources_json", columnDefinition = "TEXT")
+private String matchedSourcesJson;
 
     @Column(name = "created_at", nullable = false)
     private Instant createdAt = Instant.now();
