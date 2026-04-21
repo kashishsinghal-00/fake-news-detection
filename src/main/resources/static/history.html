@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>History — Fake News Detector</title>
+    <link rel="stylesheet" href="/css/theme.css">
+</head>
+<body>
+<nav class="nav">
+    <div class="nav-brand">Fake News Detector</div>
+    <div class="nav-links">
+        <span id="userEmail" class="muted" style="margin-right:0.5rem"></span>
+        <a href="#" id="logoutBtn">Log out</a>
+        <a href="/app.html">Checker</a>
+        <a href="/">Home</a>
+    </div>
+</nav>
+
+<main class="container-narrow" style="max-width:900px">
+    <div class="card-glass">
+        <h1 style="margin-top:0">Your check history</h1>
+        <p class="muted">Stored in the database for your account.</p>
+        <p id="errorBox" class="error hidden"></p>
+        <div id="historyList" class="sources-list"></div>
+        <div class="actions" style="margin-top:1rem">
+            <button type="button" id="loadMoreBtn" class="btn btn-primary hidden">Load more</button>
+        </div>
+    </div>
+</main>
+
+<script src="/js/auth.js"></script>
+<script src="/js/history.js"></script>
+</body>
+</html>

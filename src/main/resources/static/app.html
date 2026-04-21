@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checker — Fake News Detector</title>
+    <link rel="stylesheet" href="/css/theme.css">
+</head>
+<body>
+<nav class="nav">
+    <div class="nav-brand">Fake News Detector</div>
+    <div class="nav-links">
+        <span id="userEmail" class="muted" style="margin-right:0.5rem"></span>
+        <a href="#" id="logoutBtn">Log out</a>
+        <a href="/history.html">History</a>
+        <a href="/">Home</a>
+    </div>
+</nav>
+
+<main class="container-narrow" style="max-width:900px">
+    <div class="card-glass">
+        <h1 style="margin-top:0">Check news</h1>
+        <p class="muted">Paste a headline or paragraph. You can optionally paste source URLs (one per line) to improve verification.</p>
+        <label class="label" for="newsText">News text</label>
+        <textarea id="newsText" rows="8" placeholder="Example: NASA confirms new moon mission… or Hindi: आज की मुख्य खबर…"></textarea>
+        <label class="label" for="providedSources">Sources (optional, one URL per line)</label>
+        <textarea id="providedSources" rows="3" placeholder="https://…&#10;https://…"></textarea>
+        <div class="actions">
+            <button id="checkBtn" class="btn btn-primary" type="button">Check news</button>
+        </div>
+        <p id="errorBox" class="error hidden"></p>
+    </div>
+
+    <section id="resultCard" class="card-glass hidden" style="margin-top:1rem">
+        <h2 style="margin-top:0">Result</h2>
+        <div class="result-grid">
+            <div>
+                <p class="muted">Assessment</p>
+                <p id="verdictText" class="value"></p>
+            </div>
+            <div>
+                <p class="muted">P(real)</p>
+                <p id="probText" class="value"></p>
+            </div>
+            <div>
+                <p class="muted">Technical verdict</p>
+                <p id="statusText" class="value"></p>
+            </div>
+            <div>
+                <p class="muted">Confidence</p>
+                <p id="confidenceText" class="value"></p>
+            </div>
+        </div>
+        <p id="countsText" class="muted" style="margin-top:0.5rem"></p>
+        <p id="dateNote" class="muted" style="margin-top:0.35rem"></p>
+        <p id="claimedNote" class="muted" style="margin-top:0.35rem"></p>
+        <p id="detailNote" class="muted" style="margin-top:0.35rem;line-height:1.45"></p>
+        <h3>Matched sources</h3>
+        <div id="sourcesList" class="sources-list"></div>
+    </section>
+</main>
+
+<script src="/js/auth.js"></script>
+<script src="/js/app.js"></script>
+</body>
+</html>

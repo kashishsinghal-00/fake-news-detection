@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create account</title>
+    <link rel="stylesheet" href="/css/theme.css">
+</head>
+<body>
+<nav class="nav">
+    <div class="nav-brand"><a href="/" style="color:inherit;text-decoration:none">Fake News Detector</a></div>
+    <div class="nav-links">
+        <a href="/login.html">Log in</a>
+    </div>
+</nav>
+
+<main class="container-narrow">
+    <div class="card-glass">
+        <h1 style="margin-top:0">Create account</h1>
+        <p class="muted">Password must be at least 6 characters.</p>
+        <form id="registerForm">
+            <label class="label" for="fullName">Full name (optional)</label>
+            <input id="fullName" type="text" autocomplete="name" maxlength="160">
+            <label class="label" for="email">Email</label>
+            <input id="email" type="email" autocomplete="email" required>
+            <label class="label" for="password" style="margin-top:1rem">Password</label>
+            <input id="password" type="password" autocomplete="new-password" minlength="6" required>
+            <div class="actions">
+                <button class="btn btn-primary" type="submit" style="width:100%">Register</button>
+            </div>
+            <p id="errorBox" class="error hidden"></p>
+        </form>
+        <p class="muted" style="margin-top:1rem">Already registered? <a href="/login.html">Log in</a></p>
+    </div>
+</main>
+<script src="/js/auth.js"></script>
+<script src="/js/register.js"></script>
+</body>
+</html>

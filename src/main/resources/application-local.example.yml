@@ -1,0 +1,11 @@
+# Copy to application-local.yml (gitignored) and set your MySQL password.
+# Run with: spring-boot.run.profiles=local
+# Or set env: MYSQL_PASSWORD and APP_JWT_SECRET
+
+spring:
+  datasource:
+    password: your_mysql_root_password_here
+
+app:
+  jwt:
+    secret: replace-with-a-random-string-at-least-32-characters-long
